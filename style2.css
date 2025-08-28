@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* الخلفية */
+body {
+    background-color: #e0e7f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* الحاوية الرئيسية */
+.login-container {
+    background-color: #e0e7f1;
+    padding: 40px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 9px 9px 16px #b8bec7,
+                -9px -9px 16px #ffffff;
+    text-align: center;
+    position: relative;
+    animation: fadeInScale 0.8s ease-in-out forwards;
+}
+
+/* زر تغيير الوضع */
+.toggle-mode {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #e0e7f1;
+    padding: 5px 8px;
+    border-radius: 50%;
+    box-shadow: 4px 4px 8px #b8bec7,
+                -4px -4px 8px #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+/* تأثير عند مرور الماوس */
+.toggle-mode:hover {
+    box-shadow: inset 4px 4px 8px #b8bec7,
+                inset -4px -4px 8px #ffffff;
+}
+
+/* العنوان */
+.login-container h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #333;
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* الحقول */
+.login-container input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: none;
+    outline: none;
+    background: #e0e7f1;
+    border-radius: 12px;
+    box-shadow: inset 5px 5px 10px #b8bec7,
+                inset -5px -5px 10px #ffffff;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.2s ease-in-out;
+    opacity: 0;
+    animation: slideIn 1s ease-in-out forwards;
+}
+
+/* تأثير عند التركيز */
+.login-container input:focus {
+    box-shadow: inset 3px 3px 6px #b8bec7,
+                inset -3px -3px 6px #ffffff;
+}
+
+/* زر الدخول */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #e0e7f1;
+    border-radius: 12px;
+    box-shadow: 5px 5px 10px #b8bec7,
+                -5px -5px 10px #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    transition: all 0.3s ease-in-out;
+    opacity: 0;
+    animation: fadeUp 1s ease-in-out forwards;
+    animation-delay: 0.6s;
+}
+
+/* تأثير عند المرور بالماوس */
+.login-container button:hover {
+    box-shadow: inset 5px 5px 10px #b8bec7,
+                inset -5px -5px 10px #ffffff;
+}
+
+/* الوضع الداكن */
+body.dark {
+    background-color: #1e1e1e;
+}
+
+body.dark .login-container {
+    background-color: #1e1e1e;
+    box-shadow: 9px 9px 16px #111,
+                -9px -9px 16px #2a2a2a;
+}
+
+body.dark .login-container h2 {
+    color: #fff;
+}
+
+body.dark .login-container input {
+    background-color: #1e1e1e;
+    color: #fff;
+    box-shadow: inset 5px 5px 10px #111,
+                inset -5px -5px 10px #2a2a2a;
+}
+
+body.dark .login-container button {
+    background-color: #1e1e1e;
+    color: #fff;
+    box-shadow: 5px 5px 10px #111,
+                -5px -5px 10px #2a2a2a;
+}
+
+body.dark .toggle-mode {
+    background-color: #1e1e1e;
+    box-shadow: 4px 4px 8px #111,
+                -4px -4px 8px #2a2a2a;
+}
+
+/* الأنيميشن */
+@keyframes fadeInScale {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
